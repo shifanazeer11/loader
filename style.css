@@ -1,0 +1,38 @@
+.practice{
+ width: 200px;
+ height: 200px;
+ background-color: green;
+}
+@media(max-width:300px){
+.practice{
+    background-color: brown;
+}
+}
+@media(min-width:300px) and (max-width: 400px){
+.practice{
+    background-color: pink;
+}
+}
+@media(min-width:400px) and (max-width: 600px){
+.practice{
+    background-color: rgb(232, 242, 35);
+}
+}
+
+.loader{
+    width: 200px;
+    height: 200px;
+    border: 20px solid rgb(50, 21, 196);
+    border-top: 20px solid rgb(176, 87, 87); 
+    border-radius: 50%;
+    animation: spinanimate 1s ease-in 0s infinite normal;
+}
+@keyframes spinanimate{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
